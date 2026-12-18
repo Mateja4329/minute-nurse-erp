@@ -114,7 +114,7 @@ const LoginForm = () => {
 
               {/* Registration link for new users smoothly integrated at the bottom */}
               <div className="text-center text-muted border-top pt-4">
-                Novi ste na poslu ili ste novi pacijent? <br/>
+                Novi ste pacijent i treba Vam nalog? <br/>
                 <Link to="/register" style={{ color: '#1a7a68', fontWeight: 'bold', textDecoration: 'none' }}>
                   Kreirajte nalog ovde
                 </Link>

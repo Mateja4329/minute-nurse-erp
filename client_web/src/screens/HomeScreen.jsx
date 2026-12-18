@@ -174,7 +174,7 @@ const HomeScreen = () => {
           <Card className="bg-light rounded shadow-sm border-0 p-4">
             <h3 className="fw-bold mb-3">Imate pitanje?</h3>
             <p className="text-muted small mb-4">
-              Niste registrovani, a potrebna Vam je informacija? Pošaljite nam brzi upit i naša dežurna služba će Vam odgovoriti.
+              Potrebna Vam je informacija? Pošaljite nam brzi upit i naša dežurna služba će Vam odgovoriti.
             </p>
             <Form onSubmit={sendAnInquiry}>
               <Form.Group className="mb-3" controlId="guestEmail">
